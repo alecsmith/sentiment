@@ -40390,5 +40390,21 @@
     "etp_pc": 0.81,
     "equity_pc": 0.58,
     "vix": 23.81
+  },
+  {
+    "date": "2026-11-30",
+    "total_pc": 0.89,
+    "index_pc": 1.06,
+    "etp_pc": 1.02,
+    "equity_pc": 0.57,
+    "vix": 19.26
+  },
+  {
+    "date": "2026-12-01",
+    "total_pc": 0.88,
+    "index_pc": 1.1,
+    "etp_pc": 0.85,
+    "equity_pc": 0.56,
+    "vix": 19.26
   }
 ]
